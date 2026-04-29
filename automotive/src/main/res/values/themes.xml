@@ -1,0 +1,7 @@
+<resources>
+    <!-- 使用 Theme.AppCompat 或 Theme.MaterialComponents 作为父类 -->
+    <style name="Theme.CarService" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 状态栏颜色（如果需要） -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>
